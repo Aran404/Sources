@@ -1,0 +1,9 @@
+{
+    "check_nitro": false,
+    "check_two_boosts_available": false,
+    "check_phone_verified": false,
+    "check_email_verified": false,
+    "check_subbed": false,
+    "check_non_subbed": false,
+    "check_flagged": false
+}

@@ -1,0 +1,14 @@
+{
+    "remove_guilds": true,
+    "remove_friends": true,
+    "remove_dms": true,
+    "remove_pfp": true,
+    "remove_bio": true,
+    "remove_banner": true,
+    "remove_status": true,
+    "remove_auths": true,
+    "remove_connections": true,
+    "remove_pronouns": true,
+    "remove_pms": true,
+    "remove_hypesquad": true
+}
