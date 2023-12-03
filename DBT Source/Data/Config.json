@@ -1,0 +1,12 @@
+{
+    "License": "",
+    "UseProxies": true,
+    "Watermark": {
+        "Name": "Boostio.cc",
+        "Bio": "Cheap Boosts @ Boostio.cc"
+    },
+    "Captcha": {
+        "ApiKey": "",
+        "Service": "capsolver"
+    }
+}
