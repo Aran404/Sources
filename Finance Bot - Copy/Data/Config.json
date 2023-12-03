@@ -1,0 +1,33 @@
+{
+   "discord_bot": {
+      "bot_settings": {
+         "guild_id": "1176339934479655024",
+         "token": "MTE3ODM5Njk0NzYwMjc0MzQzNg.GZ25UH.OOL6JGfNeti_UktSac3HWsUaGWIIhMb690a7A0"
+      },
+      "complete": {
+         "customer_role_id": "1178032667967631431",
+         "vouches_channel_id": "",
+         "100_role_id": "1180609743484629062",
+         "250_role_id": "",
+         "500_role_id": "",
+         "1000_role_id": ""
+      },
+      "payment_methods": {
+         "Litecoin": "ltc1qg3w442dc5k6yazpmgn8258ynx02yehau4vh8wt",
+         "Bitcoin": "bc1ql97zxl6hk3qx2atmcez5gs9y8camckeqrjsxsa",
+         "Ethereum": "0x55DF5BEFdf6d6c32CF39a928C3719890F4A94070",
+         "Solana": "Be9Ai1FfQRz1CqLdLybTvw9TpDRCzKpgMpy7dpBdWbkH",
+         "Cashapp": ""
+      },
+      "logger": {
+         "emojis": {
+            "success": "<a:yes:1089187779939930203>",
+            "error": "<a:no:1089187655809507418>",
+            "info": "<a:alerts:1079481858359828540>",
+            "unauthorized": "<a:warning-1:1089187891760087040>"
+         },
+         "embed_color": "#ff7dd8"
+      },
+      "owner_ids": ["1076948705183285268", "1178869500515463268"]
+   }
+}
