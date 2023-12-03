@@ -1,0 +1,22 @@
+{
+   "generator": {
+      "custom_password": "Spotium",
+      "password_suffix": "%d%d%d%d",
+      "display_name": "Spotium",
+      "display_name_suffix": "%d%d%d%d",
+      "use_alternate_proxy_on_captcha": "3acovrwt:67jq1gcgcqaphs1v@proxy.snowproxies.digital:8000",
+      "retry_fails": false
+   },
+   "threads": {
+      "max_threads": 1,
+      "amount_of_accounts": 1
+   },
+   "captcha": {
+      "max_retries": 60,
+      "api_key": "CAP-570D3268DBDC2A572A371B3006175FBD"
+   },
+   "hotmailbox": {
+      "api_key": "2270a5586ff2457194f76c2996f53568",
+      "domain": "hotmail"
+   }
+}
